@@ -29181,5 +29181,12 @@
     "author": "Marc Panu",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Replace the file explorer with an Apple Notes-style drill-down navigator.",
     "repo": "marcpanu/obsidian-mobile-explorer"
+  },
+  {
+    "id": "folder-graph-organizer",
+    "name": "Folder Graph Organizer",
+    "author": "dogdrone",
+    "description": "Automatically creates folder index notes and links all notes to them, creating clean folder-cluster bubbles in Obsidian graph view.",
+    "repo": "jacobbarcys-dot/folder-graph-organizer"
   }
 ]
